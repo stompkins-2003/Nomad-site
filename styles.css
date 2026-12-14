@@ -668,9 +668,9 @@ footer {
 @media (max-width: 900px) {
   .site-header { height: 96px; }
   .brand { width: 76px; }
-  .header-brand-group { gap: 12px; }
+  .header-brand-group { gap: 14px; }
   .header-socials { gap: 8px; }
-  .social-icon { width: 18px; height: 18px; }
+  .social-icon { width: 24px; height: 24px; flex: 0 0 24px; }
   .menu-toggle {
     display: grid;
     gap: 7px;
