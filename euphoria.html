@@ -12,9 +12,31 @@
 </head>
 <body>
   <header class="site-header" id="top">
-    <a class="brand" href="index.html" aria-label="Nomad RV home">
-      <img src="nomad_official_logo.webp" alt="Nomad RV">
-    </a>
+    <div class="header-brand-group">
+      <a class="brand" href="index.html" aria-label="Nomad RV home">
+        <img src="nomad_official_logo.webp" alt="Nomad RV">
+      </a>
+      <div class="header-socials" role="group" aria-label="Social media">
+        <a class="social-icon" href="https://www.instagram.com/nomad_rvs" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect>
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+            <circle cx="17.5" cy="6.5" r="1.25" fill="currentColor"></circle>
+          </svg>
+        </a>
+        <a class="social-icon" href="https://www.facebook.com/nomadrvs" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M13.55 21v-8h2.68l.4-3h-3.08V8.1c0-.87.29-1.47 1.53-1.47h1.64V3.95c-.28-.04-1.25-.12-2.37-.12-2.35 0-3.96 1.43-3.96 4.05V10H7.74v3h2.65v8h3.16z"></path>
+          </svg>
+        </a>
+        <a class="social-icon" href="https://www.youtube.com/@nomadrvs" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"></rect>
+            <path d="m10 8.5 5.5 3.5-5.5 3.5z" fill="currentColor"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
       <span></span><span></span>
     </button>
@@ -23,10 +45,10 @@
       <details class="nav-dropdown">
         <summary>Euphoria</summary>
         <div class="nav-submenu">
-          <a href="#models">Overview</a>
           <a href="#euphoria-models">Models</a>
           <a href="#features">Features</a>
-          <a href="#specifications">Specifications</a>
+          <a href="#specifications">Euphoria Specifications</a>
+          <a href="#euphoria-xl-specifications">Euphoria XL Specifications</a>
         </div>
       </details>
       <a href="dealers.html">Dealers</a>
@@ -63,21 +85,14 @@
           <p class="eyebrow dark">The Euphoria line</p>
           <h2 id="euphoria-models-heading">Choose your Euphoria.</h2>
         </div>
-        <p>Three models, with sleeping layouts to suit your next adventure.</p>
-      </div>
-      <div class="euphoria-model-grid">
-        <article class="euphoria-model-card">
-          <span>01</span>
-          <h3>XL King</h3>
-        </article>
-        <article class="euphoria-model-card">
-          <span>02</span>
-          <h3>XL Queen</h3>
-        </article>
-        <article class="euphoria-model-card">
-          <span>03</span>
-          <h3>XL Twin Beds</h3>
-        </article>
+        <nav class="euphoria-model-jumps" aria-label="Jump to model specifications">
+          <ul>
+            <li><a href="#specifications">Euphoria <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#euphoria-xl-specifications">Euphoria XL King <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#euphoria-xl-specifications">Euphoria XL Queen <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#euphoria-xl-specifications">Euphoria XL Twin Beds <span aria-hidden="true">↓</span></a></li>
+          </ul>
+        </nav>
       </div>
     </section>
 
@@ -120,8 +135,8 @@
 
     <section class="specs" id="specifications">
       <div class="spec-heading">
-        <p class="eyebrow">Specifications</p>
-        <h2>Everything you need.<br>Nothing you don't.</h2>
+        <p class="eyebrow">Euphoria</p>
+        <h2>Euphoria specifications.</h2>
         <a class="button button-outline" href="Nomad RV's Euphoria Spec Sheet.pdf" target="_blank" rel="noopener">Download PDF</a>
       </div>
       <div class="spec-panels">
@@ -187,9 +202,98 @@
       </div>
     </section>
 
+    <section class="specs euphoria-xl-specs" id="euphoria-xl-specifications">
+      <div class="spec-heading">
+        <p class="eyebrow">Euphoria XL</p>
+        <h2>Euphoria XL specifications.</h2>
+        <a class="button button-outline" href="EUPHORIA XL spec sheet.pdf" target="_blank" rel="noopener">Download XL PDF</a>
+      </div>
+      <div class="spec-panels">
+        <details>
+          <summary>Chassis &amp; performance <span>+</span></summary>
+          <div class="spec-content">
+            <dl>
+              <div><dt>MSRP</dt><dd>$325,350</dd></div>
+              <div><dt>Chassis</dt><dd>AWD Mercedes Sprinter 170 3500</dd></div>
+              <div><dt>Engine</dt><dd>High-output 2.0L 4-cylinder diesel</dd></div>
+              <div><dt>Transmission</dt><dd>9G-TRONIC 9-speed automatic</dd></div>
+              <div><dt>GVWR / OCCC</dt><dd>11,030 lbs / 1,250 lbs</dd></div>
+              <div><dt>Wheels &amp; tires</dt><dd>295/70/R17 super single rims and tires</dd></div>
+              <div><dt>Body</dt><dd>Composite camper body</dd></div>
+              <div><dt>Camera</dt><dd>Backup camera</dd></div>
+            </dl>
+          </div>
+        </details>
+        <details>
+          <summary>Dimensions &amp; exterior <span>+</span></summary>
+          <div class="spec-content">
+            <dl>
+              <div><dt>Body height</dt><dd>10 ft 8 in</dd></div>
+              <div><dt>Body width</dt><dd>7 ft 2 in</dd></div>
+              <div><dt>Overall length</dt><dd>24 ft 6 in, excluding rear storage box</dd></div>
+              <div><dt>Entry &amp; windows</dt><dd>Tern Overland entry door; dual-pane windows with blinds and screens</dd></div>
+              <div><dt>Steps</dt><dd>Adjustable aluminum entry steps</dd></div>
+              <div><dt>Pass-through storage</dt><dd>32 in W x 36 in H x 82 in L; 47 in wide for King Bed configuration</dd></div>
+              <div><dt>Exterior components</dt><dd>Girard 14 ft electric awning with wind sensor; front bumper with 12K winch; rear bumper with spare tire and aluminum storage box</dd></div>
+            </dl>
+          </div>
+        </details>
+        <details>
+          <summary>Electrical system <span>+</span></summary>
+          <div class="spec-content">
+            <dl>
+              <div><dt>Battery</dt><dd>48V Lithionics lithium battery package, 16.9 kWh</dd></div>
+              <div><dt>Power management</dt><dd>Victron Cerbo GX with 7 in GX Touch screen, Victron solar controller, and MFCO AC/DC fuse and breaker panel</dd></div>
+              <div><dt>Inverter/charger</dt><dd>Victron 48/3000 watt</dd></div>
+              <div><dt>Outlets &amp; lighting</dt><dd>12V DC and 120V AC outlets; 12 dimmable LED ceiling puck lights</dd></div>
+              <div><dt>Solar</dt><dd>1,200 watts</dd></div>
+              <div><dt>External power</dt><dd>Shore power smart plug and Lithionics secondary alternator</dd></div>
+            </dl>
+          </div>
+        </details>
+        <details>
+          <summary>Interior &amp; plumbing <span>+</span></summary>
+          <div class="spec-content">
+            <dl>
+              <div><dt>Standing height</dt><dd>79 in</dd></div>
+              <div><dt>Living space</dt><dd>Solid-surface countertop, all-aluminum cabinets, 42 in dinette benches with table by bed</dd></div>
+              <div><dt>Fresh water</dt><dd>50-gallon inside tank; PEX piping; switched water pump</dd></div>
+              <div><dt>Winterization</dt><dd>Low-point drain and bypass valve</dd></div>
+              <div><dt>Grey water</dt><dd>31-gallon undermount tank with heater pad</dd></div>
+              <div><dt>Bathroom</dt><dd>28 x 34 in shower/wet bath for Queen Bed; 31 x 34 in for Twin and King Bed layouts</dd></div>
+              <div><dt>Water &amp; heat</dt><dd>Rixens water heater and cabin heat</dd></div>
+              <div><dt>Toilet</dt><dd>Portable cassette toilet</dd></div>
+            </dl>
+          </div>
+        </details>
+        <details>
+          <summary>Comfort &amp; appliances <span>+</span></summary>
+          <div class="spec-content">
+            <dl>
+              <div><dt>Refrigerator</dt><dd>Nova Kool 6800 fridge/freezer</dd></div>
+              <div><dt>Bed options</dt><dd>6 in memory-foam Queen mattress or Twin Bed configuration</dd></div>
+              <div><dt>Internet</dt><dd>Starlink satellite internet</dd></div>
+              <div><dt>Ventilation &amp; A/C</dt><dd>MaxxAir 7500K fan; Climate Command 12,000 BTU 48V air conditioner</dd></div>
+              <div><dt>Cooking</dt><dd>Contoure USA convection microwave/air fryer and portable induction cooktop</dd></div>
+              <div><dt>Other</dt><dd>3 in memory-foam custom cushion in Sunbrella fabric or marine-grade vinyl; running boards; tank monitoring in garage and on GX Touch screen</dd></div>
+            </dl>
+          </div>
+        </details>
+        <details>
+          <summary>Options listed on the XL sheet <span>+</span></summary>
+          <div class="spec-content">
+            <dl>
+              <div><dt>Lighting &amp; protection</dt><dd>Under-cabinet lights, rear differential guard, Triple R LR750 lights with DRL, rock lights, Baja fog lights and Baja A-pillar ditch lights</dd></div>
+              <div><dt>Equipment &amp; storage</dt><dd>ARB air compressor with two chucks, Aluminess electric bike lift, MaxTrax holder with four boards</dd></div>
+            </dl>
+          </div>
+        </details>
+      </div>
+    </section>
+
     <section class="options">
       <div>
-        <p class="eyebrow dark">Available options</p>
+        <p class="eyebrow dark">Euphoria options</p>
         <h2>Make it yours.</h2>
       </div>
       <div class="option-grid">
@@ -206,7 +310,7 @@
       <img src="nomad_official_logo.webp" alt="" class="contact-mark">
       <p class="eyebrow">Start your journey</p>
       <h2>Bring Euphoria home.</h2>
-      <a class="button button-light" href="mailto:info@nomadrvs.com?subject=Euphoria%20inquiry">Contact Nomad RV</a>
+      <a class="button button-light" href="mailto:sales@nomadrvs.com?subject=Euphoria%20inquiry">Contact Nomad RV</a>
     </section>
   </main>
 

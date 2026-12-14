@@ -47,5 +47,5 @@ inquiryForm?.addEventListener("submit", (event) => {
     body
   });
 
-  window.location.href = `mailto:info@nomadrvs.com?${email.toString()}`;
+  window.location.href = `mailto:sales@nomadrvs.com?${email.toString()}`;
 });

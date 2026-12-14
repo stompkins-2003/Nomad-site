@@ -34,6 +34,17 @@ body {
 }
 .brand { display: flex; width: 88px; }
 .brand img { width: 100%; height: auto; }
+.header-brand-group { display: flex; align-items: center; gap: 20px; }
+.header-socials { display: flex; align-items: center; gap: 12px; }
+.social-icon {
+  display: inline-flex;
+  width: 20px;
+  height: 20px;
+  color: inherit;
+}
+.social-icon svg { display: block; width: 100%; height: 100%; }
+.social-icon:hover { opacity: .68; }
+.social-icon:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .main-nav { display: flex; align-items: center; gap: 34px; }
 .main-nav a {
   color: inherit;
@@ -151,6 +162,13 @@ body {
   color: #555b52;
   font-size: 16px;
   line-height: 1.8;
+}
+.home-intro > p:not(.eyebrow).home-certification-note {
+  margin: -12px auto 28px;
+  color: #777c73;
+  font-size: 12px;
+  letter-spacing: .03em;
+  line-height: 1.6;
 }
 .home-contact {
   display: flex;
@@ -472,36 +490,39 @@ footer a {
   letter-spacing: -.04em;
   font-weight: 500;
 }
-.euphoria-models-heading > p {
-  max-width: 380px;
-  margin: 0 0 5px;
-  color: #555b52;
-  font-size: 15px;
-  line-height: 1.7;
+.euphoria-model-jumps {
+  width: min(100%, 470px);
+  margin-bottom: 5px;
 }
-.euphoria-model-grid {
+.euphoria-model-jumps ul {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 42px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
-.euphoria-model-card {
-  min-height: 190px;
-  padding: 25px 28px;
-  border: 1px solid var(--line);
-  background: var(--paper);
+.euphoria-model-jumps a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  color: #555b52;
+  font-size: 14px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color .2s ease, border-color .2s ease;
 }
-.euphoria-model-card span {
-  color: #92998d;
-  font-size: 11px;
+.euphoria-model-jumps a:hover {
+  border-color: var(--gold);
+  color: var(--ink);
 }
-.euphoria-model-card h3 {
-  margin: 48px 0 0;
-  font-family: Georgia, serif;
-  font-size: clamp(25px, 3vw, 36px);
-  font-weight: 500;
+.euphoria-model-jumps a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
 }
-
 .highlights { padding: 110px 8vw 120px; background: var(--cream); }
 .highlight-grid {
   display: grid;
@@ -533,6 +554,7 @@ footer a {
   color: white;
   background: #171c18;
 }
+.euphoria-xl-specs { background: #242a25; }
 .spec-heading h2 { font-size: clamp(46px, 5vw, 72px); }
 .spec-heading .button { margin-top: 38px; }
 .spec-panels { border-top: 1px solid rgba(255,255,255,.18); }
@@ -646,6 +668,9 @@ footer {
 @media (max-width: 900px) {
   .site-header { height: 96px; }
   .brand { width: 76px; }
+  .header-brand-group { gap: 12px; }
+  .header-socials { gap: 8px; }
+  .social-icon { width: 18px; height: 18px; }
   .menu-toggle {
     display: grid;
     gap: 7px;
@@ -697,7 +722,6 @@ footer {
   .intro { grid-template-columns: 1fr; gap: 42px; padding: 80px 5vw; }
   .euphoria-models { padding: 80px 5vw; }
   .euphoria-models-heading { align-items: flex-start; flex-direction: column; gap: 20px; }
-  .euphoria-model-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .highlight-grid { grid-template-columns: repeat(2, 1fr); }
   .highlight-grid article:nth-child(2) { border-right: 0; }
   .highlight-grid article:nth-child(3), .highlight-grid article:nth-child(4) { border-top: 1px solid var(--line); }
@@ -707,6 +731,8 @@ footer {
 }
 
 @media (max-width: 600px) {
+  .hero { height: 68vh; min-height: 520px; max-height: 680px; }
+  .hero .hero-video { object-position: 25% center; }
   .hero h1 { font-size: 74px; }
   .home-hero h1 { font-size: clamp(52px, 16vw, 74px); }
   .home-hero-note { display: none; }
@@ -722,9 +748,6 @@ footer {
   .hero-actions { align-items: flex-start; flex-direction: column; }
   .hero-meta { display: none; }
   .intro h2, .options h2, .contact h2 { font-size: 46px; }
-  .euphoria-model-grid { grid-template-columns: 1fr; }
-  .euphoria-model-card { min-height: 145px; }
-  .euphoria-model-card h3 { margin-top: 32px; }
   .highlight-grid { grid-template-columns: 1fr; }
   .highlight-grid article, .highlight-grid article:not(:first-child) {
     min-height: 210px;
