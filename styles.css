@@ -376,6 +376,19 @@ footer a {
   inset: 0;
   background: linear-gradient(90deg, rgba(5,10,7,.78) 0%, rgba(5,10,7,.18) 68%, rgba(5,10,7,.28) 100%);
 }
+.hero-shade::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: clamp(72px, 8vw, 128px);
+  height: clamp(88px, 15vh, 150px);
+  background: radial-gradient(ellipse at bottom left, rgba(5,10,7,.82) 0%, rgba(5,10,7,.54) 45%, transparent 100%);
+  opacity: 0;
+  transition: opacity .15s ease;
+  pointer-events: none;
+}
+.hero-video.mask-video-corner ~ .hero-shade::after { opacity: 1; }
 .hero-content {
   position: absolute;
   left: 8vw;
@@ -618,7 +631,7 @@ footer a {
   color: white;
   background: linear-gradient(135deg, #53614f, #171c18);
 }
-.contact-mark { width: 76px; filter: brightness(0) invert(1); margin-bottom: 24px; }
+.contact-mark { width: 144px; margin-bottom: 24px; }
 .contact h2 { margin-bottom: 34px; }
 
 footer {
@@ -733,6 +746,7 @@ footer {
 @media (max-width: 600px) {
   .hero { height: 68vh; min-height: 520px; max-height: 680px; }
   .hero .hero-video { object-position: 25% center; }
+  .hero .hero-video.is-first-shot { object-position: 35% center; }
   .hero h1 { font-size: 74px; }
   .home-hero h1 { font-size: clamp(52px, 16vw, 74px); }
   .home-hero-note { display: none; }

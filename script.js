@@ -18,6 +18,24 @@ navigation?.querySelectorAll("a").forEach((link) => {
   });
 });
 
+const heroVideo = document.querySelector(".hero-video");
+
+if (heroVideo) {
+  const secondShotStartsAt = 2.9;
+  const cornerFlashStartsAt = 2;
+  const updateHeroVideoFraming = () => {
+    heroVideo.classList.toggle("is-first-shot", heroVideo.currentTime < secondShotStartsAt);
+    heroVideo.classList.toggle(
+      "mask-video-corner",
+      heroVideo.currentTime >= cornerFlashStartsAt && heroVideo.currentTime < secondShotStartsAt
+    );
+  };
+
+  heroVideo.addEventListener("timeupdate", updateHeroVideoFraming);
+  heroVideo.addEventListener("seeked", updateHeroVideoFraming);
+  updateHeroVideoFraming();
+}
+
 const backToTop = document.querySelector(".back-to-top");
 
 if (backToTop) {
