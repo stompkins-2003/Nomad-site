@@ -433,6 +433,19 @@ footer a {
 }
 .button-light { background: white; color: var(--ink); }
 .button-outline { border: 1px solid rgba(255,255,255,.6); color: white; }
+.spec-buttons .button-orange {
+  background-color: #bf5700;
+  border: 1px solid #bf5700;
+  color: #fff;
+}
+.spec-buttons .button-orange.button-compact {
+  min-height: 44px;
+  padding: 0 16px;
+}
+.spec-buttons .button-orange:hover {
+  background-color: #9c4700;
+  border-color: #9c4700;
+}
 .text-link { color: white; text-decoration: none; font-size: 12px; font-weight: 700; }
 .text-link span { margin-left: 8px; }
 .hero-meta {
@@ -773,5 +786,7 @@ footer {
   .option-grid { grid-template-columns: 1fr; }
   .option-grid span:nth-child(odd) { border-right: 0; }
   .option-grid span:nth-child(even) { padding-left: 0; }
-  footer { align-items: flex-start; flex-direction: column; gap: 8px; }
+  footer { align-items: flex-start; flex-direction: column; gap: 8px; 
+  }
 }
+
